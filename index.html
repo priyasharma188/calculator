@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+             
+<h1>Simple Calculator</h1>
+<button class="dark">change mood</button>
+<div class="container">
+    <div class="box">
+        <input type="text" id="display" readonly style="width:281px; height:40px; margin-top: 20px; margin-left: 9px;"><br><br>
+          <button onclick="appendValue('7')"><h1>7</h1></button>
+          <button onclick="appendValue('8')"><h1>8</h1></button>
+          <button onclick="appendValue('9')"><h1>9</h1></button>
+          <button onclick="appendValue('/')"><h1>/</h1></button><br><br>
+  
+          <button onclick="appendValue('4')"><h1>4</h1></button>
+          <button onclick="appendValue('5')"><h1>5</h1></button>
+          <button onclick="appendValue('6')"><h1>6</h1></button>
+          <button onclick="appendValue('*')"><h1>*</h1></button><br><br>
+
+         <button onclick="appendValue('1')"><h1>1</h1></button>
+         <button onclick="appendValue('2')"><h1>2</h1></button>
+         <button onclick="appendValue('3')"><h1>3</h1></button>
+         <button onclick="appendValue('-')"><h1>-</h1></button><br><br>
+
+         <button onclick="appendValue('0')"><h1>0</h1></button>
+        <button onclick="appendValue('.')"><h1>.</h1></button>
+        <button onclick="calculate()"><h1>=</h1></button>
+       <button onclick="appendValue('+')"><h1>+</h1></button><br><br>
+
+      <button onclick="clearDisplay()"><h2>C</h2></button>
+      <button onclick="deleteLast()"><h2>DEL</h2></button>
+</div>
+<script src="home.js"></script>
+</body>
+</html>
